@@ -8,6 +8,7 @@
 | **Status** | LIVING DOCUMENT |
 | **Last Updated** | 2026-05-09 |
 | **Audience** | Collaborators, employers, open source peers |
+| **Contact** | jared@jaredallison.net |
 
 ---
 
