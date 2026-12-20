@@ -159,6 +159,8 @@ The Unit thinks out loud — in writing, in conversation, in code. This is not a
 | **[the-time-factory](https://github.com/JaredMAllison/the-time-factory)** | Balloon-based visual calendar — makes time spatial and legible | Vanilla JS canvas rendering, Express + SQLite, zero-framework frontend architecture |
 | **[cockpit](https://github.com/JaredMAllison/cockpit)** | The operator's dashboard: day map, vault reader, capture | Python service, plain HTML front end, 327 tests, containerized deploys |
 
+The reference instance (Marlin) and the earlier assistant and work-vault prototypes are private; ask me about them.
+
 ---
 
 ## 7. Design Contract
