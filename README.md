@@ -70,12 +70,12 @@ The metaphor that fits: *running a Ferrari on fumes, mostly in first gear, in st
 
 | Time | Typical Mode |
 |---|---|
-| Morning (0800-1200) | Deep work — architecture, implementation, writing |
-| Early afternoon (1200-1500) | Code review, async collaboration, planning |
-| Late afternoon (1500-1700) | Documentation, light tasks, winding down |
-| Evening | Lower bandwidth — not suitable for deep decisions |
+| Day | Coordination, review, async collaboration, routine work |
+| Night | Deep work: architecture, design, hard problems. Best alone, in quiet, with nothing else competing |
 
 These are patterns, not commitments. What is reliable: the Unit needs uninterrupted blocks for generative work. Meetings scheduled into deep blocks degrade the rest of the day.
+
+Best at night, with no one around and nothing in my ears: just me and the problem.
 
 ### 3.3 Depletion States
 
