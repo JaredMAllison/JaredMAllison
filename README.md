@@ -48,7 +48,10 @@ When reviewing the Unit's code:
 - The Unit will defend design decisions with reasoning. That is not defensiveness — it is making the trade-off structure visible so you can decide together.
 
 When the Unit reviews your code:
-- Expect line-level attention to correctness, testing, and security.
+- Expect review at the level of the system: how the change fits the architecture, what it touches, what it exposes, and how it fails.
+- Expect the tests to be checked. If it isn't tested, it isn't done.
+- Expect operational questions: how it deploys, how it's monitored, how it's rolled back, and where its secrets and data live.
+- Line-by-line review is not the Unit's mode. Pair the Unit with a reviewer who works at that level.
 - Feedback is direct and about the code. Flat tone is not hostility.
 - If there is a nits-only approval, the nits matter but are non-blocking. The Unit trusts your judgment on whether to address them.
 
