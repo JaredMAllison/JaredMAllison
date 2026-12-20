@@ -1,7 +1,7 @@
 **Jared Allison** · Systems and network administrator  
 **Background:** MSP systems administration: multi-client networks, Microsoft 365, backup and recovery, endpoint fleets.  
 **What I build:** self-hosted, AI-assisted infrastructure for neurodivergent users. I design and operate it; AI writes the code under my architecture and testing.  
-**Looking for:** remote infrastructure, systems administration or knowledge management roles, in teams that work async and write things down.  
+**Looking for:** remote infrastructure, systems administration, applied-AI operations or knowledge management roles, in teams that work async and write things down.  
 **Contact:** jared@jaredallison.net
 
 ---
