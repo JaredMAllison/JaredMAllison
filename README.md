@@ -175,7 +175,7 @@ These are not preferences. They are operational requirements that govern how the
 - **Mode is operator-declared, never inferred.** Context and availability should be explicit, not guessed from calendar or activity signals. Inference would be wrong often enough to break trust.
 - **The system holds memory so the operator doesn't have to.** Offloading is the point. Everything is documented. If it isn't written down, it didn't happen.
 - **Never delete work.** Completion is logged, not erased. Iteration is visible in history.
-- **The words are the Unit's.** LLMs serve as tools for articulation pressure and reframing — they do not contribute verbiage by default. Every line in this document and the system it describes is the Unit's own, shaped through conversation but not generated. Authorship integrity is load-bearing.
+- **The words are the Unit's; the code is directed.** Writing is the Unit's own, shaped through conversation with LLMs but not generated. Code is written by AI under the Unit's architecture, review and testing. Authorship integrity is load-bearing: the history says which is which.
 
 ---
 
