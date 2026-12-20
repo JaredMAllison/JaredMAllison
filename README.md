@@ -155,11 +155,8 @@ The Unit thinks out loud — in writing, in conversation, in code. This is not a
 
 | Repo | What It Is | What It Shows |
 |---|---|---|
-| **[marlin](https://github.com/JaredMAllison/marlin)** | Task surfacing engine — surfaces one task at a time via phone push notifications | Python backend, systemd service design, notification pipeline, AuDHD-aware task design |
 | **[the-time-factory](https://github.com/JaredMAllison/the-time-factory)** | Balloon-based visual calendar — makes time spatial and legible | Vanilla JS canvas rendering, Express + SQLite, zero-framework frontend architecture |
 | **[cockpit](https://github.com/JaredMAllison/cockpit)** | Unified HUD for the cognitive prosthetic stack — Zelda-themed panel switcher | React dashboard, modular panel architecture, API-first design |
-| **[lmf-ollama-obsidian](https://github.com/JaredMAllison/lmf-ollama-obsidian)** | Local AI orchestration — Ollama + RAG integrated with Obsidian | Python async architecture, LLM routing, embedding pipelines, retrieval-augmented generation |
-| **[prosper0](https://github.com/JaredMAllison/prosper0)** | Work-scoped exobrain — locally-sovereign AI assistant for a single employer relationship | Trust architecture, data boundaries, scope-limited AI agents |
 
 ---
 
