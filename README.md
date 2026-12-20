@@ -155,6 +155,7 @@ The Unit thinks out loud — in writing, in conversation, in code. This is not a
 
 | Repo | What It Is | What It Shows |
 |---|---|---|
+| **[lmf](https://github.com/JaredMAllison/lmf)** | The framework under the stack: host setup, services, health checks, backups, voice capture | Self-hosted infrastructure (systemd, containers, TLS, WireGuard), tested Python, an Android client, decisions recorded as ADRs |
 | **[the-time-factory](https://github.com/JaredMAllison/the-time-factory)** | Balloon-based visual calendar — makes time spatial and legible | Vanilla JS canvas rendering, Express + SQLite, zero-framework frontend architecture |
 | **[cockpit](https://github.com/JaredMAllison/cockpit)** | Unified HUD for the cognitive prosthetic stack — Zelda-themed panel switcher | React dashboard, modular panel architecture, API-first design |
 
