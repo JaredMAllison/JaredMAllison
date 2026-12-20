@@ -12,7 +12,7 @@
 |---|---|
 | **Subject** | Jared M. Allison |
 | **Alias** | The Unit |
-| **Version** | 0.1.0 |
+| **Version** | 0.2.0 |
 | **Status** | LIVING DOCUMENT |
 | **Last Updated** | 2026-12-19 |
 | **Audience** | Collaborators, employers, open source peers |
